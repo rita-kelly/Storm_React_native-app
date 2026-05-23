@@ -1,0 +1,97 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+
+# Environment & secrets (never commit keys)
+.env
+.env.local
+.env.*.local
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Metro / bundler
+.metro-health-check*
+*.tsbuildinfo
+
+# Logs & debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.iml
+.project
+.classpath
+.settings/
+
+# Testing & coverage
+coverage/
+.jest/
+
+# Android — build outputs & local SDK path (keep source, ignore artifacts)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.cxx/
+android/captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+.externalNativeBuild/
+.cxx/
+
+# iOS — build outputs (if present)
+ios/build/
+ios/Pods/
+ios/**/*.xcworkspace
+!ios/**/*.xcworkspace/contents.xcworkspacedata
+ios/**/*.xcuserdata
+ios/.xcode.env.local
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Kotlin
+.kotlin/
+
+# Patch / merge
+*.orig.*
+*.hprof
+
+# Gradle (any subfolder)
+.gradle/
+**/build/
+
+# Optional: ignore full native folders if you only use `expo prebuild` in CI
+# Uncomment these if you do NOT want android/ios in the repo:
+# /android
+# /ios
